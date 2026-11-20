@@ -1,5 +1,7 @@
 # Full Signal Path
 
+![The finished Portland vs Seattle scorebar on air.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/on-air.png)
+
 Follow one complete path — controller to ScorePlus to league server to audience display — and save the working setup for the next fixture.
 
 This walkthrough follows one complete signal path: a scoreboard controller feeds ScorePlus, ScorePlus publishes to a league server and reads the rest of the league back, and the result is what the audience display shows. Do it once in the venue before the doors open, then save the game so the wiring, layouts and ticker are ready for the next fixture.

@@ -1,8 +1,9 @@
 # Display Studio
 
+![The Display Studio with a Portland vs Seattle broadcast scorebar, layer list and element properties.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/studio.png)
+
 The studio is where the graphic is built. Start with the walkthrough below, then use the [Studio Reference](Studio-Reference) for every element and property.
 
-![Display Studio](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/studio.png)
 
 ## Design a Scorebug
 

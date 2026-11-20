@@ -1,5 +1,7 @@
 # Conditionals
 
+![The Conditionals editor with a trigger, a clock condition and a clock-decimals action.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/conditionals.png)
+
 Conditionals are rules that change the artwork when the game says so: colours, visibility, text, position and even the layout on air.
 
 Conditionals are rules that change the artwork when the game says so. Open **Conditionals…** in the Display Studio's layout bar, press **+ Rule**, and build a condition from the game's fields — score, clock, period, possession, down, timeouts, penalty, game-ended and the rest — with the operators that field supports.

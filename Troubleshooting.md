@@ -1,5 +1,7 @@
 # Troubleshooting
 
+![The console status line and output controls used while diagnosing a show.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 The problems that come up most often in a venue, and the quickest way through each one.
 
 **The audience screen is black, or a video disappeared.**

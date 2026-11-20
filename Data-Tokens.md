@@ -1,5 +1,7 @@
 # Data Tokens
 
+![The Display Studio binding real game values into a broadcast scorebar.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/studio.png)
+
 Tokens bind an element to live game data. Type one into a text element, or insert it with the studio toolbar.
 
 Bind live data by typing a token into a text element's content, or by using the toolbar buttons which insert them for you.

@@ -1,5 +1,7 @@
 # Getting Started
 
+![The ScorePlus control panel after starting a Portland vs Seattle game.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 New to ScorePlus? This page takes you from downloading the app to a live scorebug on a second screen.
 
 ## Install and Run

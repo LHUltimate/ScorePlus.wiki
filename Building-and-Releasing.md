@@ -1,5 +1,7 @@
 # Building and Releasing
 
+![The ScorePlus operator console a release build ships.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 Build a self-contained Windows release, then publish it with the release script.
 
 Building needs the **.NET 10 SDK** with the Windows desktop targeting pack.

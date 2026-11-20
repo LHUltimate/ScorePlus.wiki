@@ -1,5 +1,7 @@
 # Keybinds
 
+![The keybind editor with the shared score, clock and output buttons.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/keybinds.png)
+
 Nothing is bound by default. Assign the keys that match how you work, per sport.
 
 Nothing is bound by default — every key is yours to assign.

@@ -1,5 +1,7 @@
 # Multiview
 
+![The media and multiview workspace used to route sources.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/media.png)
+
 The Multiview wall watches program, audience, cameras, replay and blank sources at once without changing what is on air.
 
 Press **Multiview** in the header to open a wall for watching sources at once. Press the pencil button to edit the tiles, add or remove tiles, and choose a source for each one:

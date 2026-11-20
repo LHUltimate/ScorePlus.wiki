@@ -1,8 +1,9 @@
 # The Console
 
+![The ScorePlus control panel calling Portland 24, Seattle 17, 3rd & 7 with 04:12 left in the fourth.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 The main window is the operator console: both teams, every clock, the sport controls, the program preview and the buttons that put a layout on air. This is the full tour.
 
-![ScorePlus control panel](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
 
 The main window is one page, top to bottom.
 

@@ -1,5 +1,7 @@
 # League Cloud and Tickers
 
+![A league-fed scorebar on air.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/on-air.png)
+
 Bring league scores into ScorePlus and build a rotating ticker with games, news headlines and score alerts.
 
 ### Bring in league scores

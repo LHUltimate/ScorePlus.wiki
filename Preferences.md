@@ -1,5 +1,7 @@
 # Preferences
 
+![The Preferences window.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/settings.png)
+
 Theme, accents, hints, the phone remote, update checks and the show-wide value switch delay.
 
 | Setting | Default | Notes |

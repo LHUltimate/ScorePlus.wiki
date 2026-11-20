@@ -1,8 +1,9 @@
 # Macros
 
+![The macro board and its timeout sequence.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/macros.png)
+
 A macro is one button that changes several things in order, so a recurring sequence never needs four hurried clicks.
 
-![Macro board](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/macros.png)
 
 A **macro** is one button that changes several things in order. Use it for a recurring sequence — “timeout, stop the clock, show the sponsor card”, “period break, clear the floor, ready the next layout” — instead of pressing four controls while the play is moving.
 

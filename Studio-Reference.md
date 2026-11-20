@@ -1,5 +1,7 @@
 # Studio Reference
 
+![The studio property panel with an element selected.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/studio.png)
+
 Every toolbar button, element type and property in Display Studio, plus the display and layout bars, icons, safety rules and keyboard controls.
 
 Layout: toolbar across the top, layers down the left, canvas in the middle, properties on the right, and the display/layout bars above the canvas.
