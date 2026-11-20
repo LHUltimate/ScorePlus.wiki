@@ -2,8 +2,9 @@
 
 ![The Event Log window with the show’s recorded actions and status messages.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/event-log.png)
 
+Above is the event log window, which shows everything that has happened in your game. This would be a good first step to solving an issue.
 
-The problems that come up most often in a venue, and the quickest way through each one.
+Here are the problems that come up most often in a venue, and the quickest way through each one.
 
 **The audience screen is black, or a video disappeared.**
 Check which display the window is showing and press **Update Output**. A display that has never been published shows nothing. If a *video* box is empty, its tag doesn't match the clip that's cued — check the clip's tag, or set the element to **ANY**.
