@@ -1,6 +1,7 @@
 # Getting Started
 
-![The ScorePlus control panel after starting a Portland vs Seattle game.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![Starting a new game: choose the sport, name the game and pick a starting design.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/new-game.png)
+
 
 New to ScorePlus? This page takes you from downloading the app to a live scorebug on a second screen.
 

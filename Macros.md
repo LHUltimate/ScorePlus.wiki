@@ -1,6 +1,7 @@
 # Macros
 
-![The macro board and its timeout sequence.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/macros.png)
+![The macro board and the timeout sequence editor.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/macros.png)
+
 
 A macro is one button that changes several things in order, so a recurring sequence never needs four hurried clicks.
 

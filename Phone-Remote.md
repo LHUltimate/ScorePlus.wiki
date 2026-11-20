@@ -1,6 +1,7 @@
 # Phone Remote
 
-![The console the phone remote mirrors.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![The console whose state and controls the phone remote mirrors.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 
 Serve the control panel to a phone or tablet on the same Wi-Fi, with a read-only wall board at `/watch`.
 

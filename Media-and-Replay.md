@@ -1,6 +1,7 @@
 # Media, Cameras and Replay
 
-![The MEDIA tab with clips, cameras, speakers and transport controls.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/media.png)
+![The MEDIA tab with the clip library, live cameras, microphones, speaker buses and transport controls.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/media.png)
+
 
 The MEDIA tab is the show’s clip library, camera router, audio mixer and replay deck. This page covers folders, playlists, tags, speaker routing, live cameras, replay and switch animations.
 

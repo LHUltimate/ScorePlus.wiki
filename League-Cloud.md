@@ -1,6 +1,7 @@
 # League Cloud and Tickers
 
-![A league-fed scorebar on air.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/on-air.png)
+![The League Cloud setup window with upload, feed, polling and import controls.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/league-cloud.png)
+
 
 Bring league scores into ScorePlus and build a rotating ticker with games, news headlines and score alerts.
 

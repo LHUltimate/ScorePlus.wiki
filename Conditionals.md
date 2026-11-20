@@ -1,6 +1,7 @@
 # Conditionals
 
-![The Conditionals editor with a trigger, a clock condition and a clock-decimals action.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/conditionals.png)
+![The Conditionals window with a clock trigger, condition and clock-decimals action.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/conditionals.png)
+
 
 Conditionals are rules that change the artwork when the game says so: colours, visibility, text, position and even the layout on air.
 

@@ -1,6 +1,7 @@
 # Roadmap
 
-![The current on-air scorebar.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/on-air.png)
+![The current audience output window.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/output.png)
+
 
 ScorePlus is an evolving production tool. These are the areas still being built.
 

@@ -1,6 +1,7 @@
 # Hardware and the Horn
 
-![The operator console where hardware and horn status are shown.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![The Hardware window with the controller profile, transport, ports and live raw log.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/hardware.png)
+
 
 Connect a scoreboard controller, read its data, and choose the sound ScorePlus makes when a clock expires.
 

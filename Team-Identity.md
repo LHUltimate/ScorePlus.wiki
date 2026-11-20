@@ -1,6 +1,7 @@
 # Team Identity and Colours
 
-![The home team identity window with Portland colours and record.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/team-identity.png)
+![The home team identity window with Portland colours, record and logo.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/team-identity.png)
+
 
 Names, abbreviations, mascots, logos and team colours are set in the console and read live by every layout.
 

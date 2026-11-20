@@ -6,7 +6,8 @@
 
 <p align="center"><strong>One operator console. Unlimited displays. A scorebug you design yourself.</strong></p>
 
-![The ScorePlus control panel calling Portland 24, Seattle 17, 3rd & 7 with 04:12 left in the fourth.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![The operator console during Portland 24, Seattle 17, 3rd & 7 with 04:12 left in the fourth.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+
 
 ScorePlus is a native Windows scoreboard and broadcast graphics system for live production. The operator console and the audience output are the same program, talking to each other instantly — press **+1** and the graphic changes before your finger leaves the button. Everything runs locally: no browser, no server, no internet connection, and no separate .NET install.
 

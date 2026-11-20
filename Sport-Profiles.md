@@ -1,6 +1,7 @@
 # Sport Profiles
 
-![The football sport profile, including period length, timeouts and sport values.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/sport-profiles.png)
+![The football sport profile with periods, clocks, scoring and sport values.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/sport-profiles.png)
+
 
 Sport Profiles changes how a sport behaves: periods, clocks, timeouts, scoring buttons and the sport-specific values on the console.
 

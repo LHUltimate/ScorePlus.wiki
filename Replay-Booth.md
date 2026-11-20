@@ -1,6 +1,7 @@
 # Replay Booth
 
-![The MEDIA tab where replay sources and cameras are prepared.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/media.png)
+![The Replay Booth with the camera wall, recorded clocks and replay scrubber.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/replay-booth.png)
+
 
 The Replay Booth is the referee’s review room: every camera, a two-minute rewind, frame stepping, and the game, play and stoppage clocks as they read at that moment.
 

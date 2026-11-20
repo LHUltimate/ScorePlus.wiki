@@ -1,6 +1,7 @@
 # Displays and Layouts
 
-![The studio layout bar and canvas used to build every display layout.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/studio.png)
+![The display picker used to send an audience window to one of the show displays.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/display-picker.png)
+
 
 A **display** is one audience screen. A **layout** is one design that a display can show. This page covers adding screens, building hand-overs, linking displays, sharing parts and switching layouts during a show.
 

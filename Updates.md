@@ -1,6 +1,7 @@
 # Updates
 
-![Preferences, where update and workflow options live.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/settings.png)
+![Preferences, including the update and workflow settings.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/settings.png)
+
 
 Installed copies check this project’s GitHub releases at launch and can replace themselves after verifying the installer hash.
 

@@ -1,6 +1,7 @@
 # Multiview
 
-![The media and multiview workspace used to route sources.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/media.png)
+![The multiview wall with program, audience, replay and camera tiles.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/multiview.png)
+
 
 The Multiview wall watches program, audience, cameras, replay and blank sources at once without changing what is on air.
 

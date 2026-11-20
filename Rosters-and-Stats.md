@@ -1,6 +1,7 @@
 # Rosters and Player Stats
 
-![The ROSTERS tab with a player selected and the football stat sheet open.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/stats.png)
+![The ROSTERS tab with the Portland Varsity roster and the selected player stat sheet.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/stats.png)
+
 
 The ROSTERS tab is a player desk: build rosters, track stat columns, put a selected player on the graphic, and import or export teams and players.
 

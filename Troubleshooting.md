@@ -1,6 +1,7 @@
 # Troubleshooting
 
-![The console status line and output controls used while diagnosing a show.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![The Event Log window with the show’s recorded actions and status messages.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/event-log.png)
+
 
 The problems that come up most often in a venue, and the quickest way through each one.
 

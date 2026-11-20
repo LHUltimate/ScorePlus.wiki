@@ -1,6 +1,7 @@
 # Project and Tests
 
-![The operator console exercised by the test suites.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/console.png)
+![A detached control panel exercising the same console controls.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/control-panel.png)
+
 
 Where the code lives and how to run the headless, UI smoke and HTML render suites.
 

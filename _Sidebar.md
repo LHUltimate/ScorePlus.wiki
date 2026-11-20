@@ -29,6 +29,7 @@
 
 **Reference**
 - [Data Tokens](Data-Tokens)
+- [Window Gallery](Window-Gallery)
 - [Preferences](Preferences)
 - [Files and Folders](Files-and-Folders)
 - [Updates](Updates)

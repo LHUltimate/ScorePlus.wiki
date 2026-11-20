@@ -1,6 +1,7 @@
 # Files and Folders
 
-![ScorePlus preferences, including the saved paths and workflow settings.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/settings.png)
+![The launcher where a new game, a saved game or an autosave is opened.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/launcher.png)
+
 
 What each ScorePlus file type holds, and where the app keeps saves, autosaves, rosters, fonts, logos and logs.
 

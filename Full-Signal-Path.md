@@ -1,6 +1,7 @@
 # Full Signal Path
 
-![The finished Portland vs Seattle scorebar on air.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/on-air.png)
+![The real audience output window showing Portland 24, Seattle 17 and 3rd & 7.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/output.png)
+
 
 Follow one complete path — controller to ScorePlus to league server to audience display — and save the working setup for the next fixture.
 
