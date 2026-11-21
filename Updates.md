@@ -1,8 +1,5 @@
 # Updates
 
-![Preferences, including the update and workflow settings.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/settings.png)
-
-
 Installed copies check this project’s GitHub releases at launch and can replace themselves after verifying the installer hash.
 
 An installed copy checks for a new version at launch, and it already knows where to look: the app carries this project's GitHub releases feed, so **publishing a release is the whole update**.
