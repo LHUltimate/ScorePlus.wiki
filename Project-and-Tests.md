@@ -1,8 +1,5 @@
 # Project and Tests
 
-![A detached control panel exercising the same console controls.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/control-panel.png)
-
-
 Where the code lives and how to run the headless, UI smoke and HTML render suites.
 
 ```
