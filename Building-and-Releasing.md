@@ -1,8 +1,5 @@
 # Building and Releasing
 
-![The launcher a built release opens into.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/launcher.png)
-
-
 Build a self-contained Windows release, then publish it with the release script.
 
 Building needs the **.NET 10 SDK** with the Windows desktop targeting pack.
