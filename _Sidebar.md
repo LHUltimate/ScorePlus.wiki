@@ -7,7 +7,7 @@
 - [The Console](Console)
 - [Troubleshooting](Troubleshooting)
 
-**The show**
+**The Show**
 - [Displays and Layouts](Displays-and-Layouts)
 - [Display Studio](Display-Studio)
 - [Studio Reference](Studio-Reference)
@@ -20,14 +20,14 @@
 - [Conditionals](Conditionals)
 - [League Cloud and Tickers](League-Cloud)
 
-**Inputs and venue**
+**Inputs and Venue**
 - [Keybinds](Keybinds)
 - [Phone Remote](Phone-Remote)
 - [Hardware and the Horn](Hardware-and-Horn)
 - [Full Signal Path](Full-Signal-Path)
 - [Sport Profiles](Sport-Profiles)
 
-**Reference**
+**References**
 - [Data Tokens](Data-Tokens)
 - [Window Gallery](Window-Gallery)
 - [Preferences](Preferences)
