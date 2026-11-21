@@ -13,6 +13,7 @@ ScorePlus is a native Windows scoreboard and broadcast graphics system for live 
 
 > **Beta software.** ScorePlus is in beta and builds are updated every few days. Expect rough edges, and don't make it the only copy of a show you care about.
 
+**ScorePlus is in no way affiliated with, endorsed by, or connected to Renewed Vision or ProScoreboard.**
 
 ## Start here
 
