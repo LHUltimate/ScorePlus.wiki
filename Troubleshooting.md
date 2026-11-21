@@ -2,7 +2,8 @@
 
 ![The Event Log window with the show’s recorded actions and status messages.](https://raw.githubusercontent.com/wiki/lhultimate/ScorePlus/assets/event-log.png)
 
-Above is the event log window, which shows everything that has happened in your game. Looking through the event log would be a good first step to solving an issue.
+Above is the event log window, which shows everything that has happened in your game. 
+Looking through the event log would be a good first step to solving an issue.
 
 Here are the problems that come up most often in a venue, and the quickest way through each one.
 
