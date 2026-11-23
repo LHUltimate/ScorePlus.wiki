@@ -426,8 +426,4 @@ Several live sources can be on air together: each camera and each microphone kee
 
 ---
 
-<sub>ScorePlus · beta · bugs are expected and reports are welcome.</sub>
-
----
-
 [← Home](Home) · [Getting Started](Getting-Started) · [Troubleshooting](Troubleshooting) · [Report an issue](https://github.com/lhultimate/ScorePlus/issues)
